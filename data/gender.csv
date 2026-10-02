@@ -74,6 +74,7 @@ name,source,gender,wikidata,type
 ซอยปานสุข,wikidata,-,Q8,way
 ซอยผลิตผล,wikidata,-,Q11398090,way
 ซอยฝักไข่,wikidata,-,Q954226,way
+"ซอยพระรามที่ 2 ซอย 100",wikidata,-,Q133346,way
 ซอยพระแก้ว,wikidata,-,Q1502138,way
 ซอยพันธจิตต์,wikidata,-,Q215669,way
 "ซอยมหาดเล็กหลวง 1",wikidata,-,Q2507561,way
@@ -132,6 +133,7 @@ name,source,gender,wikidata,type
 "ซอยสุขุมวิท 2",wikidata,-,Q8,way
 "ซอยสุโขทัย 10",wikidata,-,Q147538,way
 ซอยหน้าวัดวัดสัมพันธวงศ์,wikidata,-,Q16004200,way
+"ซอยหมู่บ้านสุขสันต์ 10",wikidata,-,Q8,way
 ซอยหลังพรรคชาติไทย,wikidata,-,Q1067749,way
 ซอยหลังวัดเทพธิดาราม,wikidata,-,Q2552410,way
 ซอยหลังโบสถ์พราหมณ์,wikidata,-,Q1206639,way
@@ -156,6 +158,7 @@ name,source,gender,wikidata,type
 "ซอยเจริญนคร 29/2",wikidata,-,Q1760011,way
 "ซอยเจริญนคร 3",wikidata,-,Q8432;Q8386,way
 "ซอยเจริญนคร 31",wikidata,-,Q31821799,way
+"ซอยเจริญนคร 59/1",wikidata,-,Q98966434,way
 "ซอยเจริญนคร 9",wikidata,-,Q10921868,way
 ซอยเจริญสุข,wikidata,-,Q7562091;Q8,way
 ซอยเทพหัสดิน,wikidata,-,Q111944083,way
@@ -171,7 +174,15 @@ name,source,gender,wikidata,type
 "ซอยเยาวราช 23",wikidata,-,Q28877,way
 "ซอยเยาวราช 33",wikidata,-,Q16304497,way
 "ซอยเยาวราช 8",wikidata,-,Q131295,way
+"ซอยเลียบคลองภาษีเจริญฝั่งใต้ 1/3",wikidata,-,Q21013267,way
+"ซอยเลียบคลองภาษีเจริญฝั่งใต้ 1/4",wikidata,-,Q21013267,way
+"ซอยเลียบคลองภาษีเจริญฝั่งใต้ 1/5",wikidata,-,Q100234733,way
+"ซอยเลียบคลองภาษีเจริญฝั่งใต้ 2",wikidata,-,Q2532728,way
+"ซอยเลียบคลองภาษีเจริญฝั่งใต้ 2/1.5",wikidata,-,Q155736,way
 ซอยเศรษฐการ,wikidata,-,Q4921977,way
+"ซอยเอกชัย 95/2",wikidata,-,Q16305394,way
+"ซอยเอกชัย 97",wikidata,-,Q1760011;Q472834,way
+"ซอยเอกชัย 99/1",wikidata,-,Q271179,way
 ซอยแก้วฟ้า,wikidata,-,Q99440268,way
 ซอยแยกปทุมคงคา,wikidata,-,Q16004200,way
 "ซอยโปโล 1",wikidata,-,Q134211,way
@@ -254,12 +265,14 @@ name,source,gender,wikidata,type
 ถนนบวรสถานพิมุข,wikidata,-,Q16138651,way
 ถนนบำรุงเมือง,wikidata,-,Q1043452;Q3957,way
 ถนนบูรพา,wikidata,-,Q13020601,way
+ถนนบ้านหม้อ,wikidata,-,Q11642,way
 ถนนประชาชื่น,wikidata,-,Q2472587;Q8,way
 ถนนประชาธิปไตย,wikidata,-,Q7174,way
 ถนนปรินายก,wikidata,-,Q66458741,way
 ถนนปูนซิเมนต์ไทย,wikidata,-,Q1680777,way
 ถนนพญาไท,wikidata,-,Q13013322,way
 ถนนพญาไม้,wikidata,-,Q1302736,way
+ถนนพรมแดน,wikidata,-,Q133346,way
 ถนนพระจันทร์,wikidata,-,Q16304366,way
 ถนนพระยมมรรคา,wikidata,-,Q45097,way
 ถนนพระวรุณมรรคา,wikidata,-,Q1001037,way
@@ -481,6 +494,8 @@ name,source,gender,wikidata,type
 "ซอยเจริญกรุง 61",wikidata,M,Q141215946,way
 "ซอยเจริญกรุง 69",wikidata,M,Q60469469,way
 "ซอยเจริญนคร 21",wikidata,M,Q136071414,way
+"ซอยเจริญนคร 58",wikidata,M,Q16139035,way
+"ซอยเจริญนคร 59",wikidata,M,Q16139035,way
 ซอยเจ้าคุณเทเวศร,wikidata,M,Q20564533,way
 ซอยเจ้าพระยาศรีพิพัฒน์,wikidata,M,Q25538407,way
 ซอยเวชยันตรังสฤษฏ์,wikidata,M,Q13019070,way
