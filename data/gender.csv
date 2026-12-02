@@ -7,6 +7,7 @@ name,source,gender,wikidata,type
 "คอนเซ็ปชัญ 5",wikidata,-,Q185606,way
 "คอนเซ็ปชัญ 6",wikidata,-,Q185606,way
 "คอนเซ็ปชัญ 8",wikidata,-,Q185606,way
+"ซอยกำนันแม้น 13 แยก 29",wikidata,-,Q127583,way
 ซอยข้างวัดตรีทศเทพ,wikidata,-,Q16335925,way
 ซอยข้างวัดราชนัดดาราม,wikidata,-,Q1554856,way
 ซอยคลองถมปทุมคงคา,wikidata,-,Q16004200,way
@@ -49,6 +50,8 @@ name,source,gender,wikidata,type
 ซอยซันเซต,wikidata,-,Q166564,way
 ซอยตีทอง,wikidata,-,Q19944901,way
 ซอยต้นสน,wikidata,-,Q132825,way
+ซอยทองดี,wikidata,-,Q897;Q15290,way
+ซอยทับทิม,wikidata,-,Q43088,way
 ซอยทิพย์วารี,wikidata,-,Q55642646,way
 ซอยท่าเตียน,wikidata,-,Q800154;Q101079585,way
 ซอยธนาคารกรุงเทพ,wikidata,-,Q806483,way
@@ -62,21 +65,32 @@ name,source,gender,wikidata,type
 ซอยนำเจริญ,wikidata,-,Q1760011,way
 ซอยบพิตรพิมุข,wikidata,-,Q19845334,way
 ซอยบรมบรรพต,wikidata,-,Q13017449,way
+"ซอยบางแวก 104",wikidata,-,Q100234718,way
+"ซอยบางแวก 92",wikidata,-,Q949149,way
+ซอยบุษราคัม,wikidata,-,Q334719,way
 ซอยบ้านดอกไม้,wikidata,-,Q506,way
 "ซอยบ้านดอกไม้ 1",wikidata,-,Q506,way
 "ซอยบ้านดอกไม้ 2",wikidata,-,Q506,way
 "ซอยบ้านดอกไม้ 3",wikidata,-,Q506,way
+ซอยบ้านธรรมชาติ,wikidata,-,Q7860,way
 ซอยบ้านบาตร,wikidata,-,Q385743,way
 ซอยบ้านปลายเนิน,wikidata,-,Q7200579,way
 ซอยปทุมคงคา,wikidata,-,Q16004200,way
 "ซอยประชาอุทิศ 99",wikidata,-,Q85987157,way
 ซอยประตูนกยูง,wikidata,-,Q201251;Q36794,way
+"ซอยปรีดี พนมยงค์ 11",wikidata,-,Q8,way
+"ซอยปรีดี พนมยงค์ 17",wikidata,-,Q16306473,way
+"ซอยปรีดี พนมยงค์ 19",wikidata,-,Q3363340,way
+"ซอยปรีดี พนมยงค์ 9",wikidata,-,Q8,way
 ซอยปานสุข,wikidata,-,Q8,way
 ซอยผลิตผล,wikidata,-,Q11398090,way
 ซอยฝักไข่,wikidata,-,Q954226,way
+ซอยพญานาค,wikidata,-,Q17064267,way
 "ซอยพระรามที่ 2 ซอย 100",wikidata,-,Q133346,way
 ซอยพระแก้ว,wikidata,-,Q1502138,way
 ซอยพันธจิตต์,wikidata,-,Q215669,way
+"ซอยพุทธมลฑลสาย 2 ซอย 33",wikidata,-,Q185113;Q897,way
+ซอยมรกต,wikidata,-,Q43513,way
 "ซอยมหาดเล็กหลวง 1",wikidata,-,Q2507561,way
 "ซอยมหาดเล็กหลวง 2",wikidata,-,Q2507561,way
 "ซอยมหาดเล็กหลวง 3",wikidata,-,Q2507561,way
@@ -134,12 +148,16 @@ name,source,gender,wikidata,type
 "ซอยสุโขทัย 10",wikidata,-,Q147538,way
 ซอยหน้าวัดวัดสัมพันธวงศ์,wikidata,-,Q16004200,way
 "ซอยหมู่บ้านสุขสันต์ 10",wikidata,-,Q8,way
+"ซอยหรรษา 2",wikidata,-,Q1255864,way
 ซอยหลังพรรคชาติไทย,wikidata,-,Q1067749,way
 ซอยหลังวัดเทพธิดาราม,wikidata,-,Q2552410,way
 ซอยหลังโบสถ์พราหมณ์,wikidata,-,Q1206639,way
 "ซอยหลานหลวง 14",wikidata,-,Q16307605,way
 ซอยอาคารสงเคราะห์,wikidata,-,Q13015788,way
 ซอยอาเนี้ยเก็ง,wikidata,-,Q715162,way
+"ซอยอินทามระ 13",wikidata,-,Q13012493,way
+"ซอยอินทามระ 19",wikidata,-,Q487,way
+"ซอยอินทามระ 25",wikidata,-,Q487,way
 "ซอยเจริญกรุง 14",wikidata,-,Q131295,way
 "ซอยเจริญกรุง 19",wikidata,-,Q13020635,way
 "ซอยเจริญกรุง 32",wikidata,-,Q29927930,way
@@ -169,6 +187,7 @@ name,source,gender,wikidata,type
 "ซอยเพชรเกษม 68",wikidata,-,Q9128;Q5283,way
 "ซอยเพชรเกษม 74",wikidata,-,Q929186,way
 "ซอยเพชรเกษม 80",wikidata,-,Q5283;Q897,way
+ซอยเพทาย,wikidata,-,Q178928,way
 "ซอยเยาวราช 15",wikidata,-,Q715162,way
 "ซอยเยาวราช 21",wikidata,-,Q47003909,way
 "ซอยเยาวราช 23",wikidata,-,Q28877,way
@@ -222,6 +241,7 @@ name,source,gender,wikidata,type
 ตรอกสาเก,wikidata,-,Q14677,way
 ตรอกหัวเม็ด,wikidata,-,Q215536,way
 ตรอกหิรัญ,wikidata,-,Q1368,way
+ตรอกเทวีวรญาติ,wikidata,-,Q99441295,way
 ตรอกโรงไหม,wikidata,-,Q3973051,way
 ตรอกโอเรียนเต็ล,wikidata,-,Q1631000,way
 ตรอกไก่แจ้,wikidata,-,Q244179,way
@@ -263,6 +283,7 @@ name,source,gender,wikidata,type
 ถนนบรรทัดทอง,wikidata,-,Q2444973,way
 ถนนบวรนิเวศน์,wikidata,-,Q1477699,way
 ถนนบวรสถานพิมุข,wikidata,-,Q16138651,way
+ถนนบางเชือกหนัง,wikidata,-,Q18577292,way
 ถนนบำรุงเมือง,wikidata,-,Q1043452;Q3957,way
 ถนนบูรพา,wikidata,-,Q13020601,way
 ถนนบ้านหม้อ,wikidata,-,Q11642,way
@@ -304,6 +325,7 @@ name,source,gender,wikidata,type
 ถนนวังเดิม,wikidata,-,Q3890749,way
 ถนนวัฒนธรรม,wikidata,-,Q11042,way
 ถนนวิทยุ,wikidata,-,Q729856,way
+ถนนศาลาแดง,wikidata,-,Q130789123,way
 ถนนสราญรมย์,wikidata,-,Q1489076,way
 ถนนสวนพลู,wikidata,-,Q159532,way
 ถนนสวนอ้อยซอยกลาง,wikidata,-,Q2936404,way
@@ -335,6 +357,7 @@ name,source,gender,wikidata,type
 ถนนเอกชัย,wikidata,-,Q16140459;Q13025775,way
 ถนนแก้ว,wikidata,-,Q11469,way
 ถนนโยธา,wikidata,-,Q627364,way
+ถนนโยธี,wikidata,-,Q1250916,way
 ถนนไมตรีจิตต์,wikidata,-,Q3482893,way
 ทางบริการด้านนอกของถนนกาญจนาภิเษก,wikidata,-,Q85987157,way
 ทางบริการด้านในของถนนกาญจนาภิเษก,wikidata,-,Q85987157,way
@@ -433,7 +456,11 @@ name,source,gender,wikidata,type
 "ซอยนราธิวาสราชนครินทร์ 2",wikidata,M,Q4923648,way
 ซอยนันทา-โมซาร์ท,wikidata,M,Q254,way
 ซอยนายเลิศ,wikidata,M,Q6581491,way
+"ซอยบางแวก 75",wikidata,M,Q33923,way
+"ซอยบางแวก 80",wikidata,M,Q33923,way
 ซอยบ้านพระรามสี่,wikidata,M,Q312849,way
+"ซอยปรีดี พนมยงค์ 13",wikidata,M,Q152777,way
+"ซอยปรีดี พนมยงค์ 15",wikidata,M,Q152777,way
 ซอยพระยาพิเรนทร์,wikidata,M,Q888861,way
 ซอยพระยามหาอำมาตย์,wikidata,M,Q97223005,way
 ซอยพระยาศรี,wikidata,M,Q13017610,way
@@ -456,6 +483,7 @@ name,source,gender,wikidata,type
 ซอยรามบุตรี,wikidata,M,Q13017880,way
 ซอยวรผงษ์,wikidata,M,Q13024792,way
 "ซอยศาลาแดง 1",wikidata,M,Q5879,way
+"ซอยสรงประภา 28",wikidata,M,Q24174890,way
 ซอยสันทัด,wikidata,M,Q16139732,way
 "ซอยสาทร 1",wikidata,M,Q16059370,way
 "ซอยสาทร 11",wikidata,M,Q346,way
@@ -529,6 +557,7 @@ name,source,gender,wikidata,type
 ถนนนครราชสีมา,wikidata,M,Q13022267,way
 ถนนนครสวรรค์,wikidata,M,Q461377,way
 ถนนนครไชยศรี,wikidata,M,Q13017835,way
+ถนนนวมินทร์,wikidata,M,Q855252,way
 ถนนนเรศ,wikidata,M,Q6581586,way
 ถนนบริพัตร,wikidata,M,Q461377,way
 ถนนประชาธิปก,wikidata,M,Q313124,way
